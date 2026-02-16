@@ -1,0 +1,21 @@
+<svg width="1280" height="800" viewBox="0 0 1280 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="800" fill="#F0FAFF"/>
+  <rect x="56" y="56" width="1168" height="688" rx="28" fill="url(#bg6)"/>
+  <rect x="104" y="120" width="460" height="54" rx="10" fill="#0C4A6E" fill-opacity="0.15"/>
+  <rect x="104" y="210" width="820" height="130" rx="14" fill="#0C4A6E" fill-opacity="0.13"/>
+  <rect x="104" y="374" width="660" height="30" rx="8" fill="#0C4A6E" fill-opacity="0.1"/>
+  <rect x="104" y="424" width="520" height="30" rx="8" fill="#0C4A6E" fill-opacity="0.08"/>
+  <rect x="104" y="560" width="270" height="72" rx="14" fill="#F97316"/>
+  <rect x="828" y="204" width="342" height="460" rx="20" fill="#0EA5E9" fill-opacity="0.2"/>
+  <rect x="870" y="246" width="258" height="66" rx="10" fill="#0EA5E9" fill-opacity="0.4"/>
+  <rect x="870" y="336" width="258" height="66" rx="10" fill="#0EA5E9" fill-opacity="0.32"/>
+  <rect x="870" y="426" width="258" height="66" rx="10" fill="#0EA5E9" fill-opacity="0.24"/>
+  <rect x="870" y="516" width="258" height="100" rx="14" fill="#F97316" fill-opacity="0.32"/>
+  <text x="104" y="103" fill="#0C4A6E" font-size="28" font-family="Arial, sans-serif" font-weight="700">AUTOPLAN</text>
+  <defs>
+    <linearGradient id="bg6" x1="56" y1="56" x2="1224" y2="744" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DFF4FF"/>
+      <stop offset="1" stop-color="#FDF3E8"/>
+    </linearGradient>
+  </defs>
+</svg>

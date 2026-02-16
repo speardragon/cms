@@ -1,0 +1,18 @@
+<svg width="1280" height="800" viewBox="0 0 1280 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="800" fill="#F5FBFF"/>
+  <rect x="56" y="56" width="1168" height="688" rx="28" fill="url(#bg2)"/>
+  <rect x="104" y="120" width="420" height="54" rx="10" fill="#1E293B" fill-opacity="0.14"/>
+  <rect x="104" y="210" width="900" height="120" rx="14" fill="#1E293B" fill-opacity="0.12"/>
+  <rect x="104" y="370" width="540" height="30" rx="8" fill="#1E293B" fill-opacity="0.1"/>
+  <rect x="104" y="420" width="420" height="30" rx="8" fill="#1E293B" fill-opacity="0.08"/>
+  <rect x="104" y="560" width="220" height="72" rx="14" fill="#0EA5E9"/>
+  <rect x="760" y="210" width="410" height="430" rx="20" fill="#0EA5E9" fill-opacity="0.18"/>
+  <circle cx="960" cy="386" r="110" fill="#F97316" fill-opacity="0.25"/>
+  <text x="104" y="103" fill="#1E293B" font-size="28" font-family="Arial, sans-serif" font-weight="700">DETAIL LAB</text>
+  <defs>
+    <linearGradient id="bg2" x1="56" y1="56" x2="1224" y2="744" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E9F7FF"/>
+      <stop offset="1" stop-color="#EEF2FF"/>
+    </linearGradient>
+  </defs>
+</svg>

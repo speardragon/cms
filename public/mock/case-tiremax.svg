@@ -1,0 +1,18 @@
+<svg width="1280" height="800" viewBox="0 0 1280 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="800" fill="#EEF8FF"/>
+  <rect x="56" y="56" width="1168" height="688" rx="28" fill="url(#bg3)"/>
+  <rect x="104" y="120" width="420" height="54" rx="10" fill="#0F172A" fill-opacity="0.14"/>
+  <rect x="104" y="210" width="690" height="140" rx="14" fill="#0F172A" fill-opacity="0.12"/>
+  <rect x="104" y="390" width="580" height="30" rx="8" fill="#0F172A" fill-opacity="0.09"/>
+  <rect x="104" y="440" width="500" height="30" rx="8" fill="#0F172A" fill-opacity="0.09"/>
+  <rect x="104" y="560" width="240" height="72" rx="14" fill="#0EA5E9"/>
+  <circle cx="938" cy="410" r="190" fill="#0EA5E9" fill-opacity="0.2"/>
+  <circle cx="938" cy="410" r="90" fill="#F97316" fill-opacity="0.22"/>
+  <text x="104" y="103" fill="#0F172A" font-size="28" font-family="Arial, sans-serif" font-weight="700">TIREMAX</text>
+  <defs>
+    <linearGradient id="bg3" x1="56" y1="56" x2="1224" y2="744" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E6F5FF"/>
+      <stop offset="1" stop-color="#FFF4EC"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,18 @@
+<svg width="1280" height="800" viewBox="0 0 1280 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="800" fill="#EAF7FF"/>
+  <rect x="56" y="56" width="1168" height="688" rx="28" fill="url(#bg1)"/>
+  <rect x="104" y="120" width="420" height="54" rx="10" fill="#0C4A6E" fill-opacity="0.12"/>
+  <rect x="104" y="210" width="760" height="140" rx="14" fill="#0C4A6E" fill-opacity="0.16"/>
+  <rect x="104" y="390" width="520" height="34" rx="8" fill="#0C4A6E" fill-opacity="0.14"/>
+  <rect x="104" y="450" width="420" height="34" rx="8" fill="#0C4A6E" fill-opacity="0.1"/>
+  <rect x="104" y="560" width="240" height="78" rx="14" fill="#F97316"/>
+  <rect x="930" y="180" width="240" height="320" rx="20" fill="#0EA5E9" fill-opacity="0.28"/>
+  <rect x="930" y="532" width="240" height="106" rx="16" fill="#0EA5E9" fill-opacity="0.2"/>
+  <text x="104" y="103" fill="#0C4A6E" font-size="28" font-family="Arial, sans-serif" font-weight="700">HIGHWAY EV</text>
+  <defs>
+    <linearGradient id="bg1" x1="56" y1="56" x2="1224" y2="744" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DFF3FF"/>
+      <stop offset="1" stop-color="#FDF4E7"/>
+    </linearGradient>
+  </defs>
+</svg>
